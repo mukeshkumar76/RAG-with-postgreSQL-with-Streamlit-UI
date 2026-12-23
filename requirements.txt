@@ -1,16 +1,24 @@
+# Core RAG + Streamlit
 streamlit
-psycopg2-binary
-sqlalchemy
-pgvector
 sentence-transformers
 groq
+ollama
 python-dotenv
-mcp
-pandas
-langchain
-langchain-community
+qdrant-client
+
+# MCP Server (FastAPI)
 fastapi
 uvicorn
 httpx
+mcp
+
+# Data & ML
+pandas
+langchain
+langchain-community
 torchvision
-ollama
+
+# Everything below will be installed automatically as dependencies
+# of the packages above, but pinned explicitly for reproducibility:
+# httptools, python-multipart, starlette, pydantic,
+# torch, transformers, huggingface-hub, numpy, scikit-learn, etc.

@@ -6,7 +6,7 @@ from config import Config
 
 
 # ── Page config ──────────────────────────
-st.set_page_config(page_title="AI Knowledge Agent", layout="wide")
+st.set_page_config(page_title="RAG Agent", layout="wide")
 
 # ── Document selection (sidebar, always visible) ──
 doc_dir = "./documents"
@@ -30,9 +30,9 @@ skill = st.sidebar.selectbox(
 )
 
 # ── Title ────────────────────────────────
-title = "AI Knowledge Agent"
+title = "RAG Agent-: "
 if selected_file and selected_file != "(no documents found)":
-    title += f" — {selected_file}"
+    title += f" {selected_file.rsplit('.', 1)[0]}"
 st.title(title)
 
 # ── Initialize RAG & MCP clients ─────────
